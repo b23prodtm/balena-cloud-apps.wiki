@@ -1,4 +1,4 @@
-| Commands manual | Package URL: [NodeJS `betothreeprod/balena-cloud`](https://www.npmjs.com/package/balena-cloud) |
+| Command | Package URL: [NodeJS `betothreeprod/balena-cloud`](https://www.npmjs.com/package/balena-cloud) |
 | --- | ---
 | **post_install** | *project initialization*
 ||  Initialize and restore links with balena-cloud current installation.
